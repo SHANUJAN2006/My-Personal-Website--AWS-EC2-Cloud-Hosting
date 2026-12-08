@@ -8,6 +8,9 @@ Welcome to my official GitHub profile! I specialize in **Verilog RTL design**, *
 
 ☁️ AWS Cloud Hosted: http://54.79.76.161
 
+[![Docker Hub](https://shields.io)](https://docker.com)
+
+
 ---
 
 ### 🚀 Featured Live Projects
