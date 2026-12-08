@@ -10,6 +10,8 @@ Welcome to my official GitHub profile! I specialize in **Verilog RTL design**, *
 
 🐳 Docker Hub ID: https://hub.docker.com/u/shanujan200613
 
+🌐 ORCID: https://orcid.org/0009-0004-2627-4859
+
 
 
 ---
