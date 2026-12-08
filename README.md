@@ -31,3 +31,4 @@ Welcome to my official GitHub profile! I specialize in **Verilog RTL design**, *
 ### 📫 Connect With Me
 * **Email:** j.shanu2006@gmail.com
 * **GitHub:** [@SHANUJAN2006](https://github.com)
+* **LINKEDIN:** www.linkedin.com/in/janarthanan-shanujan-495459427
